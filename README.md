@@ -10,7 +10,7 @@
 
 - Unity 版本：2022.3.62f3c1
 - 工程来源：AssetRipper 导出的 Unity 工程
-- 分析工具：AssetRipper、Il2CppDumper、ILSpy、APK 解包工具
+- 分析工具：Codex、IDA、AssetRipper、Il2CppDumper、ILSpy、APK 解包工具
 - 重点内容：Scene、Prefab、Material、Shader、Spine 动画、UI、资源引用、脚本结构分析
 
 ## 说明
