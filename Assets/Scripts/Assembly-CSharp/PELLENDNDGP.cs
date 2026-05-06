@@ -1,0 +1,8 @@
+public interface PELLENDNDGP
+{
+	void JNKABEIGJNG(string MIBAAGKCONL);
+
+	void EPBEEOMNLIH(string PANACECNLIM, string MIBAAGKCONL);
+
+	void KCCLDNHNAOP(string PANACECNLIM, string MIBAAGKCONL);
+}

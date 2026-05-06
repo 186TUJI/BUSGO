@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 860c8886ad7d453d729a667718e2ff0b, type: 3}
+  m_Name: PassengerGeneratorConfig
+  m_EditorClassIdentifier:
+  RoleCount: 24
+  MaxMixColorCount: 8
+  SuperEasyStepWeight: 64000000000000000000000000000000
+  EasyStepWeight: 64000000640000000000000000000000
+  NormalStepWeight: 64000000640000000000000000000000
+  HardStepWeight: 32000000640000000000000000000000
+  SuperHardStepWeight: 32000000640000000000000000000000
+  SuperEasyList:
+  EasyList: 50000000
+  NormalList: 500000005a000000
+  HardList: 3c000000460000005a000000
+  SuperHardList: 370000003c00000041000000460000004b00000050000000550000005a000000

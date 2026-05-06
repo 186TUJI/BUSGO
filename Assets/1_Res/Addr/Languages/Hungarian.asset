@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2bfb41ed3e8da7a4017c0b9d611a897, type: 3}
+  m_Name: Hungarian
+  m_EditorClassIdentifier:
+  texts:
+  - '{0}. szint'
+  - szabadság
+  - Ingyenes
+  - Ingyenes újraélesztés
+  - Válasszon egy <color=#51da0e>JÁRMŰT</color> a VIP térhez. Azonnal fel tudja venni a szükséges utasokat.
+  - VIP tér
+  - Keverés
+  - Rendezd át a parkolóban lévő járművek <color=#51da0e>COLOR</color>-ját.
+  - Rendezés
+  - Válogassa az <color=#51da0e>UTASOK</color> elemet a jármű színei szerint.
+  - Beállítások
+  - Nyelv
+  - Kilépés
+  - Szolgáltatási feltételek
+  - Adatvédelmi irányelvek
+  - Folytatás ?
+  - Folytatás
+  - Szerezzen új parkolóhelyet, hogy tovább játszhasson!
+  - Rendezze az utasokat szín szerint, hogy tovább játszhasson!
+  - '{0}. szint nem sikerült!'
+  - Sikertelen!
+  - Próbáld újra
+  - Már csak egy hely van!
+  - Nincs hely!
+  - Válasszon járművet a VIP térbe való belépéshez
+  - A járművek csak a nyíl irányába haladnak
+  - A CAR 4 azonos színű személy szállítására alkalmas
+  - A BUSSZON 10 azonos színű személyt szállíthatnak
+  - A furgon 6 azonos színű személy szállítására alkalmas
+  - Angol
+  - Német
+  - Spanyol
+  - Francia
+  - Magyar
+  - Indonéz
+  - Olasz
+  - Japán
+  - Koreai
+  - Portugál
+  - Román
+  - Orosz
+  - Thai
+  - Vietnámi
+  - Értékelj minket!
+  - Mondja el, hogy teljesítünk! Visszajelzése segít nekünk növekedni!
+  - Köszönöm!
+  - Nagyra értékeljük visszajelzéseit, és dolgozni fogunk a fejlődésen!
+  - Meg tudod oldani a kaotikus parkolási problémát?
+  - Egyeztesse meg a megfelelő járművet, és segítsen a kis embernek a fedélzetre jutni!
+  - Csökkentse a forgalom torlódását, szükségünk van a segítségére!
+  - Csak azok érhetik el ezt, akiknek az IQ-ja 180 fölött van!
+  - Hogyan lehet visszaállítani a közlekedési rendet?
+  - AKCIÓ
+  - NÉPSZERŰ
+  - 50% KEDVEZMÉNY
+  - HIRDETÉSEK ELMULASZTÁSA
+  - GYORS AKCIÓ
+  - VÁSÁROLJ MOST
+  - Hirdetés eltávolítása
+  - Igen
+  - Nem
+  - Újrajátszás
+  - AZ UTASOK ÉRKEZNEK
+  - Szeretnéd újra próbálni ezt a szintet?
+  - El akarod hagyni a játékot?
+  - Gyors eladás
+  - Vásárlási probléma
+  - A vásárlási modult inicializáljuk, kérjük, ellenőrizze a hálózati kapcsolatot, és próbálja meg később!
+  - A vásárlási modul inicializálása nem sikerült, kérjük, ellenőrizze a hálózati kapcsolatot, és próbálja meg később!
+  - Minden hirdetés eltávolítása ebben a játékban
+  - Hirdetés eltávolítva
+  - BOLT
+  - 50% KEDVEZMÉNY
+  - Kezdő csomag
+  - Klasszikus csomag
+  - Superior csomag
+  - Nincs autó, amit parkolni kellene
+  - A parkolóhely tele van
+  - Az autó az nyíl irányába fog mozogni
+  - Feloldás {0}. szinten
+  - Nincs elég érméd!
+  - Nincsenek hirdetések!
+  - Visszajelzés
+  - Írd le a problémákat vagy javaslatokat...
+  - Kérjük, írd le a játékban talált problémákat.
+  - Felhasználói jogok
+  - Írd le a kérelmedet...
+  - "További jogod van kérni az adataid feldolgozását, például a személyes adataid törlését vagy frissítését. További információkat a Személyiségi nyilatkozatunkban találhatsz.\nÍrd le itt a jogi kérelmedet. Alapértelmezetten töröljük a személyes adataidat ezen kérelem keretében, ha itt nem írsz semmit."
+  - Főoldal
+  - Érintse meg az igényléshez
+  - Küldés
+  - SZINT {0}
+  - Nincsenek hirdetések most, kérjük, próbálja ki később!
+  - Köszönöm!
+  - Értesítések
+  - Engedélyezze az értesítéseket, hogy soha ne maradjon le fontos játékfrissítésekről, izgalmas eseményekről és új kihívásokról!
+  - Értesítések bekapcsolása
+  - Maradj a körben!
+  - Mielőtt elindulnál, engedélyezd az értesítéseket, hogy megkapd a játékfrissítéseket. Ne maradj le az eseményekről és kihívásokról!
+  - Kérlek, adj nekünk néhány értékelést? Köszönjük!
+  - Zárva
+  - Kemény
+  - Szuperkemény
+  - Ma elfogyott a hirdetés megtekintésének száma.
+  - A várakozási idő lejárt, újra megnézheted a hirdetést
+  - Az út zsúfolt. Kérem, segítsen simán elmenni a kocsival!
+  - Garázs
+  - Az autók kilépnek a garázsból, amikor az elöl lévő hely tiszta.
+  - Az aktuális autó elmegy, és megjelenik a következő.
+  - Ellenőrizze a táblát, hányan maradtak.
+  - Koppintson a folytatáshoz
+  - Ne mutasd meg még egyszer.
+  - Kérem, legyen türelmes és várjon.
+  - Az AD betöltése sikertelen, kérjük ellenőrizze a hálózati kapcsolatot és próbálja meg újra később!
+  - Nap {0}
+  - Feladat
+  - '{0} utasok rendezése'
+  - Átmeneti {0} szint
+  - '{0} rések feloldása'
+  - Keverés használata {0} alkalommal
+  - Rendezés használata {0} alkalommal
+  - Vip {0} használata
+  - A Revival {0} alkalmazása
+  - Napi feladat
+  - Heti feladat
+  - Az autók kilépnek a garázsból, amikor az előtte lévő hely tiszta
+  - Az aktuális autó elmegy, és a következő megjelenik.
+  - Követelés
+  - Válasszon ajándékcsomagot naponta egyszer!
+  - Kék kaland
+  - Gyűjts össze  {0}  Blues, hogy megnyerd a jutalmat! Teljesítse az összes lépést, hogy megnyerje a nagydíjat!
+  - Red utazása
+  - Gyűjts össze {0}  vöröset, hogy megnyerd a jutalmat! Teljesíts minden lépést, hogy megnyerd a nagydíjat!
+  - ADS csomag eltávolítása
+  - Soha ne add fel
+  - FOLYÓCSOMAGOLÁS
+  - TÖRTÉNŐ CSOMAGOLÁS
+  - Következő
+  - Napi jutalom
+  - Állítás
+  - Visszaállítás
+  - Nyerj {0} szinteket a kerék forgatásához
+  - Következő ingyenes
+  - Pörgés
+  - Kezdő
+  - Bejelentkezés
+  - Oké
+  - MEGA CSOMAG
+  - LEGJOBB ÉRTÉK
+  - LEGNÉPSZERŰBB
+  - '{0} NAPOS VIP BÉRLET'
+  - Nincs kényszerített reklám
+  - +1 Parkolóhely
+  - Vásárlási jutalom
+  - Nem megvásárolt‌
+  - Egy további parkolóhely feloldása segíthet jobban teljesíteni a szintet.‌
+  - Több Hely‌
+  - Ma Megkapta
+  - Távolítsd el minden felugró hirdetést
+  - Vásárlások helyreállítása
+  - '{0} HETES VIP BELÉPŐ'
+  - '{0} HÓNAPOS VIP BELÉPŐ'
+  - Kezdő csomag
+  - FOGADÓ CSOMAG
+  - VERSENY CSOMAG
+  - Üdvözlet
+  - 'Tengerfenék kincse  '
+  - 'Vissza a vadonba  '
+  - 'Újraéleszt  '
+  - 'És nyiss meg egy parkolóhelyet  '
+  - 'És rendezze az utasokat  '
+  - 'Tartsd lenyomva a térkép megtekintéséhez  '
+  - 'Korlátozott ajánlat  '
+  - 'Csak egy elérhető  '
+  - 'Bónusz csomag  '
+  - 'Szuper csomag  '
+  - 'Standard csomag  '
+  - 'Mester csomag  '
+  - 'Mega csomag  '
+  - 'Pénzérme  '
+  - 'Mindet megvásárolni  '
+  - Az autók számának megjelenítése a garázsban
+  - Az autók kivezethetők
+  - Szállítószalag, ami autókat szállít
+  - Csokit vagy csalunk
+  - Hálaadás
+  - Karácsony

@@ -1,0 +1,41 @@
+* text=auto
+
+# Keep Unity text assets readable in diffs
+*.cs text diff=csharp
+*.shader text
+*.cginc text
+*.asmdef text
+*.json text
+*.yaml text
+*.yml text
+*.txt text
+*.md text
+*.meta text
+*.unity text
+*.prefab text
+*.mat text
+*.asset text
+*.controller text
+*.anim text
+*.overrideController text
+*.playable text
+*.mask text
+*.physicMaterial text
+
+# Treat common binary assets as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.obj binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.mp4 binary
+*.mov binary
+*.ttf binary
+*.otf binary
+*.dll binary
+*.exe binary

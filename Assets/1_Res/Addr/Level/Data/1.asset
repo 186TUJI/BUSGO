@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1803d07567dbea0db9db9885ce2b875f, type: 3}
+  m_Name: 1
+  m_EditorClassIdentifier:
+  m_Level: 1
+  m_Version: 15
+  m_LevelHash: 21167e83858ffbf10a73dc6bc1510181
+  m_LevelHardType: 0
+  m_VehicleList:
+  - m_Id: 12
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: -3.8479502, y: 0, z: 2.098882}
+    m_Rotation: -45
+    m_ConstraintList:
+  - m_Id: 13
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: 0.027986849, y: 0, z: 3.4701498}
+    m_Rotation: 45
+    m_ConstraintList:
+  - m_Id: 14
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: 2.1688445, y: 0, z: -0.34981364}
+    m_Rotation: -225
+    m_ConstraintList:
+  - m_Id: 15
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: -2.2737887, y: 0, z: -1.5041987}
+    m_Rotation: -135
+    m_ConstraintList:
+  m_GarageList: []
+  m_ConveyorBeltList: []
+  m_ConveyorBeltBlockGroupList: []
+  m_Sum: 26
+  m_CenterDelta: {x: 1, y: 0, z: 0.42571428}
+  m_ColorNum: 4
+  m_SortPassengerGuideIds:
+  m_Group: 0
+  m_Scale: 0.7546875
+  m_GameCarSortInfoList:
+  - hardTypeList: 00000000010000000200000003000000ffffff/f
+    sortIds: 0c0000000d0000000e0000000f000000

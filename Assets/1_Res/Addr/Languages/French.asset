@@ -1,0 +1,202 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b2bfb41ed3e8da7a4017c0b9d611a897, type: 3}
+  m_Name: French
+  m_EditorClassIdentifier:
+  texts:
+  - Niveau {0}
+  - partir
+  - Gratuit
+  - Renaissance Gratuite
+  - Choisissez un <color=#51da0e>VÉHICULE</color> pour l'espace VIP. Il peut récupérer instantanément les passagers requis.
+  - Espace VIP
+  - Mélanger
+  - Réorganiser la <color=#51da0e>COULEUR</color> des véhicules sur le parking.
+  - Trier
+  - Triez les <color=#51da0e>PASSAGERS</color> selon les couleurs des véhicules.
+  - Paramètres
+  - Langue
+  - Quitter
+  - Conditions d'utilisation
+  - Politique de confidentialité
+  - Continuer ?
+  - Continuer
+  - Obtenez une nouvelle place de parking pour continuer à jouer !
+  - Triez les passagers par couleur pour continuer à jouer !
+  - Niveau {0} Échec !
+  - Échoué !
+  - Réessayer
+  - Il reste une place !
+  - Plus de place !
+  - Choisissez un véhicule pour accéder à l'espace VIP
+  - Les véhicules circulent uniquement dans le sens de la flèche
+  - CAR peut transporter 4 personnes de la même couleur
+  - Le BUS peut transporter 10 personnes de la même couleur
+  - Le VAN peut transporter 6 personnes de la même couleur
+  - Anglais
+  - Allemagne
+  - Espagne
+  - Français
+  - Hongrois
+  - Indonésien
+  - Les Italiens
+  - Japonais
+  - Coréen
+  - Portugais
+  - Roumain
+  - Russe
+  - Thaïlandais
+  - Vietnamien
+  - Évaluez - nous!
+  - Faites-nous savoir comment nous nous en sortons ! Vos commentaires nous aident à grandir !
+  - Merci beaucoup!
+  - Nous apprécions vos commentaires et nous nous efforcerons de les améliorer!
+  - Pouvez - vous résoudre le problème du stationnement chaotique?
+  - Faites correspondre les véhicules correspondants et aidez les petites personnes à monter dans la voiture!
+  - Soulager les embouteillages, nous avons besoin de votre aide!
+  - Seules les personnes ayant un QI supérieur à 180 peuvent le faire!
+  - Comment rétablir l’ordre de circulation?
+  - VENTE
+  - POPULAIRE
+  - 50% DE RÉDUCTION
+  - SUPPRIMER LES ANNONCES
+  - VENTE RAPIDE
+  - ACHETER MAINTENANT
+  - Supprimer les publicités
+  - Oui
+  - Non
+  - Rejouer
+  - LES PASSAGERS ARRIVENT
+  - Voulez-vous essayer ce niveau à nouveau ?
+  - Voulez-vous quitter le jeu ?
+  - Vente rapide
+  - Problème d'achat
+  - Nous initialisons le module d'achat, veuillez vérifier votre connexion réseau et réessayer plus tard !
+  - Échec de l'initialisation du module d'achat, veuillez vérifier votre connexion réseau et réessayer plus tard !
+  - Supprimer toutes les publicités dans ce jeu
+  - Publicités supprimées
+  - BOUTIQUE
+  - 50 % DE RÉDUCTION
+  - PACK DÉBUTANT
+  - PACK CLASSIQUE
+  - PACK SUPÉRIEUR
+  - Il n'y a pas de voiture à garer
+  - L'espace de stationnement est plein
+  - La voiture se déplacera dans la direction de la flèche
+  - Déverrouiller au niveau {0}
+  - Pas assez de pièces !
+  - Il n'y a pas de publicités !
+  - Commentaires
+  - Décrivez les problèmes ou suggestions...
+  - Veuillez décrire les problèmes que vous rencontrez dans le jeu.
+  - Droits de l'utilisateur
+  - Décrivez votre demande...
+  - "Vous avez le droit supplémentaire de demander le traitement de vos données, comme la suppression ou la mise à jour de vos données personnelles. Vous pouvez en savoir plus dans notre Politique de confidentialité.\nDécrivez ici votre demande de droits. Nous supprimerons vos données personnelles par défaut dans cette demande si vous ne décrivez rien ici."
+  - Accueil
+  - Appuyez pour réclamer
+  - Soumettre
+  - NIVEAU {0}
+  - Aucune annonce maintenant, s'il vous plaît essayez plus tard,!
+  - Merci !
+  - Notifications
+  - Activez les notifications pour ne jamais manquer les mises à jour importantes du jeu, les événements passionnants et les nouveaux défis !
+  - Activer les notifications
+  - Restez dans la boucle !
+  - Avant de partir, activez les notifications pour recevoir les mises à jour du jeu. Ne manquez pas les événements et les défis !
+  - Pourriez-vous nous donner quelques avis, s'il vous plaît ? Merci !
+  - Déverrouillé
+  - Dur
+  - Super dur
+  - Le nombre de fois que la publicité a été visionnée est épuisé pour aujourd'hui.
+  - Le temps d'attente est terminé, vous pouvez regarder la publicité à nouveau
+  - La route est bondée. Aidez la voiture à partir en douceur!
+  - Garage
+  - Lorsque l'espace carré actuel est vide, la voiture sort du garage.
+  - La voiture actuelle est partie et la prochaine apparaîtra.
+  - Voyez combien il reste sur le signe.
+  - Cliquez sur continuer
+  - Ne plus afficher ce contenu
+  - Publicité chargement, s'il vous plaît être patient.
+  - Le chargement ad a échoué, vérifiez votre connexion réseau et réessayez plus tard!
+  - Jour {0}
+  - La Mission
+  - Trier {0} passagers
+  - Par {0} niveaux
+  - Déverrouiller {0} slots
+  - Utiliser Shuffle {0} fois
+  - Utiliser le tri {0} fois
+  - Utiliser VIP {0} fois
+  - Utilisez Revival {0} fois
+  - Tâches quotidiennes
+  - Missions hebdomadaires
+  - La voiture sort du garage lorsque l'espace carré actuel est vide
+  - Le véhicule actuel part, le prochain apparaîtra
+  - Réclamations
+  - Choisissez un pack cadeau tous les jours!
+  - L'aventure en bleu
+  - Collectez  {0}  Blues pour gagner des récompenses! Terminez toutes les étapes pour gagner le grand prix!
+  - Le voyage du rouge
+  - Collectez {0}  points rouges pour être récompensé! Terminez toutes les étapes pour gagner le grand prix!
+  - Supprimer un bundle Ads
+  - Ne jamais abandonner
+  - Composants Booster
+  - Pack de résurrection
+  - Suivant
+  - Récompenses quotidiennes
+  - Réclamations
+  - Réinitialisation
+  - Gagnez {0} niveaux pour faire tourner la roulette
+  - Suivant gratuit
+  - Rotation
+  - Démarrage
+  - Se Connecter
+  - OK
+  - MÉGA LOT
+  - MEILLEUR RAPPORT
+  - PLUS POPULAIRE
+  - PASS VIP DE {0} JOURS
+  - Pas de publicités forcées
+  - +1 Place de parking
+  - Récompense d'achat
+  - Non acheté‌
+  - Déverrouiller une place de parking supplémentaire peut vous aider à réussir le niveau.‌
+  - Plus de Places‌
+  - Aujourd'hui Récupéré
+  - Supprimer toutes les publicités pop-up
+  - Restaurer les achats
+  - PASS VIP DE {0} SEMAINE
+  - PASS VIP DE {0} MOIS
+  - Pack Débutant
+  - PACK DE BIENVENUE
+  - PACK DE COURSE
+  - Bienvenue
+  - Trésor des fonds marins
+  - 'Retour à la nature  '
+  - 'Réanimer  '
+  - 'Et débloquer une place de stationnement  '
+  - 'Et trier les passagers  '
+  - 'Maintenez pour voir la carte  '
+  - 'Offre limitée  '
+  - 'Un seul disponible  '
+  - 'Pack bonus  '
+  - 'Pack super  '
+  - 'Pack standard  '
+  - 'Pack maître  '
+  - 'Pack méga  '
+  - 'Pièce  '
+  - 'Acheter tout  '
+  - Affichage du nombre de voitures dans le garage
+  - Les voitures peuvent être sorties
+  - Tapis roulant transportant des voitures
+  - Farce ou friandise
+  - Thanksgiving
+  - Noël

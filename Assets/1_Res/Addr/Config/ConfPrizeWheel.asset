@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cafa87c9a9ebcdf8107c2e8014dee911, type: 3}
+  m_Name: ConfPrizeWheel
+  m_EditorClassIdentifier:
+  rewards:
+  - prop: 0
+    num: 15
+  - prop: 2
+    num: 1
+  - prop: 0
+    num: 125
+  - prop: 1
+    num: 1
+  - prop: 0
+    num: 60
+  - prop: 3
+    num: 1
+  weights: 23000000140000000f000000140000003c00000014000000
+  firstSpin: 5
+  spin: 10
+  cd: 43200

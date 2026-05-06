@@ -1,0 +1,471 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1803d07567dbea0db9db9885ce2b875f, type: 3}
+  m_Name: 132
+  m_EditorClassIdentifier:
+  m_Level: 132
+  m_Version: 15
+  m_LevelHash: 69fa0d24539b33572044f8a7407e9e59
+  m_LevelHardType: 0
+  m_VehicleList:
+  - m_Id: 2
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: 0.036568586, y: 0, z: 9.545329}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 3
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 8
+    m_Pos: {x: 2.2308574, y: 0, z: 9.508759}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 4
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: -2.230893, y: 0, z: 9.472185}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 5
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 6
+    m_Pos: {x: 4.388576, y: 0, z: 9.545161}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 6
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: -4.3886576, y: 0, z: 9.472191}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 7
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: 7.533881, y: 0, z: 11.33732}
+    m_Rotation: -90
+    m_ConstraintList: 02000000030000000400000005000000060000000800000009000000
+  - m_Id: 8
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: -6.5024595, y: 0, z: 10.130483}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 9
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: -8.737082, y: 0, z: 8.930894}
+    m_Rotation: -360
+    m_ConstraintList:
+  - m_Id: 11
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: 10.934962, y: 0, z: 7.0218716}
+    m_Rotation: -245
+    m_ConstraintList:
+  - m_Id: 12
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: 7.53388, y: 0, z: 8.594438}
+    m_Rotation: -245
+    m_ConstraintList: 0b000000
+  - m_Id: 13
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 8
+    m_Pos: {x: 7.2778826, y: 0, z: 6.1805873}
+    m_Rotation: -245
+    m_ConstraintList: 0e000000
+  - m_Id: 14
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: 10.605873, y: 0, z: 4.644606}
+    m_Rotation: -245
+    m_ConstraintList:
+  - m_Id: 15
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: 3.2071257, y: 0, z: 5.6320143}
+    m_Rotation: -270
+    m_ConstraintList: 0b0000000d0000000e000000
+  - m_Id: 16
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 7
+    m_Pos: {x: -1.0671307, y: 0, z: 5.760817}
+    m_Rotation: -270
+    m_ConstraintList: 0b0000000d0000000e0000000f000000
+  - m_Id: 17
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 7
+    m_Pos: {x: -5.244412, y: 0, z: 5.741744}
+    m_Rotation: -270
+    m_ConstraintList: 0b0000000d0000000e0000000f00000010000000
+  - m_Id: 18
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: -9.362276, y: 0, z: 5.778338}
+    m_Rotation: -270
+    m_ConstraintList: 0b0000000d0000000e0000000f0000001000000011000000
+  - m_Id: 19
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: 10.42303, y: 0, z: 1.6822858}
+    m_Rotation: -270
+    m_ConstraintList:
+  - m_Id: 20
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: 10.423033, y: 0, z: -0.5851422}
+    m_Rotation: -270
+    m_ConstraintList:
+  - m_Id: 21
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: 10.459575, y: 0, z: -2.8160152}
+    m_Rotation: -270
+    m_ConstraintList:
+  - m_Id: 22
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: 7.21937, y: 0, z: 1.5506865}
+    m_Rotation: -360
+    m_ConstraintList: 070000000c0000000d000000
+  - m_Id: 23
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 8
+    m_Pos: {x: 4.8787246, y: 0, z: 1.8285872}
+    m_Rotation: -360
+    m_ConstraintList: 05000000070000000c0000000d0000000f000000
+  - m_Id: 24
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: 2.5746388, y: 0, z: 2.3405938}
+    m_Rotation: -360
+    m_ConstraintList: 030000000f000000
+  - m_Id: 25
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 6
+    m_Pos: {x: 0.270635, y: 0, z: 2.267443}
+    m_Rotation: -360
+    m_ConstraintList: 0200000010000000
+  - m_Id: 26
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 8
+    m_Pos: {x: -1.9236958, y: 0, z: 1.7920144}
+    m_Rotation: -360
+    m_ConstraintList: 0400000010000000
+  - m_Id: 27
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: -4.9225907, y: 0, z: 3.5109339}
+    m_Rotation: -90
+    m_ConstraintList: 1e000000
+  - m_Id: 28
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 9
+    m_Pos: {x: -4.995733, y: 0, z: 1.353144}
+    m_Rotation: -90
+    m_ConstraintList: 1f000000
+  - m_Id: 29
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: -5.7637258, y: 0, z: -0.76799893}
+    m_Rotation: -90
+    m_ConstraintList: 20000000
+  - m_Id: 30
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 7
+    m_Pos: {x: -9.567093, y: 0, z: 3.5474536}
+    m_Rotation: -90
+    m_ConstraintList:
+  - m_Id: 31
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: -9.603814, y: 0, z: 1.4628593}
+    m_Rotation: -90
+    m_ConstraintList:
+  - m_Id: 32
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 7
+    m_Pos: {x: -10.44496, y: 0, z: -0.84114397}
+    m_Rotation: -90
+    m_ConstraintList:
+  - m_Id: 33
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: -0.9362457, y: 0, z: -2.0845919}
+    m_Rotation: -90
+    m_ConstraintList: 1d000000200000002c0000002d000000
+  - m_Id: 34
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 9
+    m_Pos: {x: 2.318663, y: 0, z: -1.8651611}
+    m_Rotation: -360
+    m_ConstraintList: 030000000f00000018000000
+  - m_Id: 35
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 6
+    m_Pos: {x: 5.5942435, y: 0, z: -2.158604}
+    m_Rotation: -270
+    m_ConstraintList: 1400000015000000
+  - m_Id: 38
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: 10.201334, y: 0, z: -5.1689844}
+    m_Rotation: -260
+    m_ConstraintList:
+  - m_Id: 41
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: 5.6328883, y: 0, z: -4.394654}
+    m_Rotation: -90
+    m_ConstraintList: 220000002a0000002c0000002d00000001000000
+  - m_Id: 42
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: -1.6311092, y: 0, z: -4.461786}
+    m_Rotation: -90
+    m_ConstraintList: 2c0000002d00000001000000
+  - m_Id: 44
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: -6.202585, y: 0, z: -3.0720139}
+    m_Rotation: -90
+    m_ConstraintList: 2d000000
+  - m_Id: 45
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 4
+    m_Pos: {x: -9.969527, y: 0, z: -2.998876}
+    m_Rotation: -90
+    m_ConstraintList:
+  - m_Id: 46
+    m_Type: 3
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: -5.7824564, y: 0, z: -6.4990764}
+    m_Rotation: -90
+    m_ConstraintList: 01000000
+  - m_Id: 56
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 1
+    m_Pos: {x: 11.27878, y: 0, z: 10.349883}
+    m_Rotation: -370
+    m_ConstraintList:
+  - m_Id: 1
+    m_Type: 1
+    m_Usage: 0
+    m_Color: 2
+    m_Pos: {x: -10.413317, y: 0, z: -5.9249687}
+    m_Rotation: -100
+    m_ConstraintList:
+  - m_Id: 10
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 3
+    m_Pos: {x: -1.0478511, y: 0, z: -6.5212426}
+    m_Rotation: -90
+    m_ConstraintList: 2e00000001000000
+  - m_Id: 36
+    m_Type: 2
+    m_Usage: 0
+    m_Color: 8
+    m_Pos: {x: 5.7455287, y: 0, z: -6.618106}
+    m_Rotation: -270
+    m_ConstraintList: 26000000
+  m_GarageList: []
+  m_ConveyorBeltList:
+  - m_Id: 0
+    m_LocalPos: {x: 0.08109248, y: 0, z: -11.170932}
+    m_ConveyDirection: 1
+    m_VehicleList:
+    - m_Id: 33554433
+      m_Type: 2
+      m_Usage: 0
+      m_Color: 2
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554434
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 7
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554435
+      m_Type: 2
+      m_Usage: 0
+      m_Color: 3
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554436
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 8
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554437
+      m_Type: 3
+      m_Usage: 0
+      m_Color: 1
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554438
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 9
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554439
+      m_Type: 3
+      m_Usage: 0
+      m_Color: 4
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554440
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 6
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554441
+      m_Type: 2
+      m_Usage: 0
+      m_Color: 7
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554442
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 2
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554445
+      m_Type: 2
+      m_Usage: 0
+      m_Color: 1
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554446
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 3
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554447
+      m_Type: 3
+      m_Usage: 0
+      m_Color: 4
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+    - m_Id: 33554448
+      m_Type: 1
+      m_Usage: 0
+      m_Color: 2
+      m_Pos: {x: 0, y: 0, z: 0}
+      m_Rotation: 0
+      m_ConstraintList:
+  m_ConveyorBeltBlockGroupList:
+  - m_BlockItemList: 1e0000001f000000200000002d00000001000000
+  - m_BlockItemList: 080000000900000011000000120000001d0000001e0000001f0000002c0000002d0000002e00000001000000
+  - m_BlockItemList: 080000000900000011000000120000001d0000001e0000001f0000002c0000002d0000002e000000
+  - m_BlockItemList: 080000000900000011000000120000001b0000001c0000001d0000001e0000001f0000002c0000002e000000
+  - m_BlockItemList: 0800000011000000120000001b0000001c0000001d0000001e0000001f0000002c0000002e000000
+  - m_BlockItemList: 08000000110000001b0000001c0000001d0000001e0000001f0000002c0000002e000000
+  - m_BlockItemList: 08000000110000001b0000001c0000001d0000001e0000002c0000002e000000
+  - m_BlockItemList: 0600000008000000110000001b0000001c0000001d0000002c0000002e000000
+  - m_BlockItemList: 06000000110000001b0000001c0000001d0000002a0000002c0000002e000000
+  - m_BlockItemList: 040000000600000010000000110000001b0000001c0000001d0000002a0000002e0000000a000000
+  - m_BlockItemList: 0400000010000000110000001a0000001b0000001c0000001d000000210000002a0000002e0000000a000000
+  - m_BlockItemList: 04000000100000001a0000001b0000001d000000210000002a0000002e0000000a000000
+  - m_BlockItemList: 04000000100000001a0000001d000000210000002a0000002e0000000a000000
+  - m_BlockItemList: 04000000100000001a000000210000002a0000000a000000
+  - m_BlockItemList: 0200000010000000190000001a000000210000002a0000000a000000
+  - m_BlockItemList: 020000001000000019000000210000002a0000000a000000
+  - m_BlockItemList: 02000000030000000f000000180000001900000021000000220000002a000000
+  - m_BlockItemList: 030000000f00000018000000190000002100000022000000
+  - m_BlockItemList: 030000000f000000180000001900000022000000
+  - m_BlockItemList: 030000000f0000001800000022000000
+  - m_BlockItemList: 050000000f000000170000001800000022000000230000002900000024000000
+  - m_BlockItemList: 050000000f0000001700000018000000230000002900000024000000
+  - m_BlockItemList: 050000000f00000017000000230000002900000024000000
+  - m_BlockItemList: 05000000070000000c0000000d0000001600000017000000230000002900000024000000
+  - m_BlockItemList: 070000000c0000000d0000001600000017000000230000002900000024000000
+  - m_BlockItemList: 070000000c0000000d00000016000000230000002900000024000000
+  - m_BlockItemList: 070000000b0000000c0000000d0000000e000000130000001400000015000000160000002600000024000000
+  - m_BlockItemList: 070000000b0000000c0000000d0000000e0000001300000014000000150000001600000026000000
+  - m_BlockItemList: 070000000b0000000c0000000d0000000e00000013000000140000001500000026000000
+  - m_BlockItemList: 070000000b0000000c0000000e0000001300000014000000150000002600000038000000
+  - m_BlockItemList: 0b0000000e0000001300000014000000150000002600000038000000
+  m_Sum: 368
+  m_CenterDelta: {x: -0.058285713, y: 0, z: 0.14428572}
+  m_ColorNum: 8
+  m_SortPassengerGuideIds:
+  m_Group: 0
+  m_Scale: 0.7546875
+  m_GameCarSortInfoList:
+  - hardTypeList: 00000000ffffff/f
+    sortIds: 040000001e000000380000000e000000030000000b0000000800000006000000150000001f0000000d000000200000000500000026000000090000000f0000001d0000002d000000010000001300000010000002020000000f0000020a000002020000020500000218000000030000021b000000040000021c000000070000002c0000000100000209000002070000021000000014000000210000000c00000019000000220000000e000002060000020d0000021a000000080000022e00000011000000170000002a00000016000000120000002900000023000000240000000a000000
+  - hardTypeList: 01000000
+    sortIds: 150000001400000020000000050000002d00000003000000260000000e0000000400000013000000240000001d000000230000000d0000000b0000002c0000001e000000380000000100000009000000010000020200000008000000100000022a0000000f0000000500000202000002080000020900000218000000040000020c00000007000002220000000e0000020a0000020d0000021b000000210000001f0000000f00000229000000060000021c000000060000001000000003000002110000002e0000001a0000000700000017000000160000000a0000001900000012000000
+  - hardTypeList: 02000000
+    sortIds: 0800000004000000090000002d0000000b0000000e0000000500000001000000380000001e0000000d0000002c0000002e00000020000000030000000f0000002a000000180000000a0000000200000022000000060000001b000000260000000400000215000000060000020c000000070000020a000002130000001d000000100000000e0000021f0000000500000210000002140000000d00000229000000090000021100000008000002070000001c0000001900000017000000120000001a0000000f00000221000000160000000200000201000002030000022400000023000000
+  - hardTypeList: 03000000
+    sortIds: 090000002000000003000000040000000e0000000600000001000000380000002d0000000d0000001400000015000000020000001e0000002c0000000b000000130000001d0000000f0000000c0000002a00000018000000100000001f00000026000000020000020d0000022200000001000002030000021b0000002900000005000000100000020a000002110000000e00000208000002080000000f0000020600000207000000120000000900000204000002170000001c000000210000002400000016000000230000000500000207000002190000002e0000001a0000000a000000

@@ -1,0 +1,112 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09959c45869cc5744614fef62471abdf, type: 3}
+  m_Name: VehicleMatData
+  m_EditorClassIdentifier:
+  m_VehicleMatConfigList:
+  - m_MainColor: {r: 1, g: 0.55423963, b: 0, a: 0}
+    m_HsvOffset: {x: -0.53, y: -0.07, z: -10.69, w: 0}
+    m_EmissionColor: {r: 0.4433962, g: 0.22477162, b: 0.0020914965, a: 0}
+    m_EmissionStrength: 0.44
+  - m_MainColor: {r: 1, g: 0.8296584, b: 0, a: 0}
+    m_HsvOffset: {x: -0.19, y: 0.92, z: -9.46, w: 0}
+    m_EmissionColor: {r: 0.5754717, g: 0.47906378, b: 0.14929691, a: 0}
+    m_EmissionStrength: 0.04
+  - m_MainColor: {r: 0.67836136, g: 0.9528302, b: 0.12135102, a: 0}
+    m_HsvOffset: {x: 0.06, y: 0.68, z: -7.72, w: 0}
+    m_EmissionColor: {r: 0.20386145, g: 0.3679245, b: 0.060742244, a: 0}
+    m_EmissionStrength: 0.05
+  - m_MainColor: {r: 0, g: 0.64705884, b: 0.14117648, a: 0}
+    m_HsvOffset: {x: 0.48, y: 1.91, z: -4.86, w: -15.05}
+    m_EmissionColor: {r: 0, g: 0.4117647, b: 0.004447421, a: 0}
+    m_EmissionStrength: 0
+  - m_MainColor: {r: 1, g: 0.3160377, b: 0.790634, a: 0}
+    m_HsvOffset: {x: -2.08, y: 0.51, z: -8.46, w: 1.78}
+    m_EmissionColor: {r: 0.4056604, g: 0.13203098, b: 0.3911056, a: 0}
+    m_EmissionStrength: 0.23
+  - m_MainColor: {r: 1, g: 0.13679248, b: 0.13679248, a: 0}
+    m_HsvOffset: {x: -0.75, y: 0.2, z: -9.2, w: 0}
+    m_EmissionColor: {r: 0.4433962, g: 0.11921501, b: 0.11921501, a: 0}
+    m_EmissionStrength: 0
+  - m_MainColor: {r: 0.110137045, g: 0.8091404, b: 0.9339623, a: 0}
+    m_HsvOffset: {x: 0.31, y: 0.52, z: -2.69, w: 0}
+    m_EmissionColor: {r: 0.026922394, g: 0.35502464, b: 0.5188679, a: 0}
+    m_EmissionStrength: 0.21
+  - m_MainColor: {r: 0.110137045, g: 0.4161292, b: 0.9339623, a: 0}
+    m_HsvOffset: {x: 0.15, y: 0.44, z: -4.79, w: -0.11}
+    m_EmissionColor: {r: 0.09202562, g: 0.1340172, b: 0.41509432, a: 0}
+    m_EmissionStrength: 0.21
+  - m_MainColor: {r: 0.5782404, g: 0.013883919, b: 0.9811321, a: 0}
+    m_HsvOffset: {x: -0.45, y: 0.09, z: -12.02, w: 0}
+    m_EmissionColor: {r: 0.41568628, g: 0.16862746, b: 0.6784314, a: 0}
+    m_EmissionStrength: 0.25
+  - m_MainColor: {r: 0.87322, g: 0.8773585, b: 0.87672925, a: 0}
+    m_HsvOffset: {x: -0.28, y: 0.93, z: -3.19, w: 0}
+    m_EmissionColor: {r: 0.12840311, g: 0.11213955, b: 0.3773585, a: 0}
+    m_EmissionStrength: 0
+  - m_MainColor: {r: 0.49184686, g: 0.4723211, b: 0.5471698, a: 0}
+    m_HsvOffset: {x: -1.14, y: 0.74, z: -2.57, w: 0}
+    m_EmissionColor: {r: 0.05113843, g: 0.045701314, b: 0.122641504, a: 0}
+    m_EmissionStrength: 0.21
+  - m_MainColor: {r: 0.19971521, g: 0.20225468, b: 0.2264151, a: 0}
+    m_HsvOffset: {x: -11.71, y: 0.26, z: -0.84, w: 0}
+    m_EmissionColor: {r: 0, g: 0, b: 0, a: 0}
+    m_EmissionStrength: 0
+  m_RoleMatConfigList:
+  - m_MainColor: {r: 1, g: 0.55423963, b: 0, a: 0}
+    m_HsvOffset: {x: -0.53, y: -0.07, z: -10.69, w: 0}
+    m_EmissionColor: {r: 0.4433962, g: 0.22477162, b: 0.0020914965, a: 0}
+    m_EmissionStrength: 0.44
+  - m_MainColor: {r: 1, g: 0.8296584, b: 0, a: 0}
+    m_HsvOffset: {x: -0.19, y: 0.92, z: -9.46, w: 0}
+    m_EmissionColor: {r: 0.5754717, g: 0.47906378, b: 0.14929691, a: 0}
+    m_EmissionStrength: 0.04
+  - m_MainColor: {r: 0.67836136, g: 0.9528302, b: 0.12135102, a: 0}
+    m_HsvOffset: {x: 0.06, y: 0.68, z: -7.72, w: 0}
+    m_EmissionColor: {r: 0.20386145, g: 0.3679245, b: 0.060742244, a: 0}
+    m_EmissionStrength: 0.05
+  - m_MainColor: {r: 0, g: 0.64705884, b: 0.14117648, a: 0}
+    m_HsvOffset: {x: 0.48, y: 1.91, z: -4.86, w: -15.05}
+    m_EmissionColor: {r: 0, g: 0.4117647, b: 0.003921569, a: 0}
+    m_EmissionStrength: 0
+  - m_MainColor: {r: 1, g: 0.3160377, b: 0.790634, a: 0}
+    m_HsvOffset: {x: -2.08, y: 0.51, z: -8.46, w: 1.78}
+    m_EmissionColor: {r: 0.4056604, g: 0.13203098, b: 0.3911056, a: 0}
+    m_EmissionStrength: 0.23
+  - m_MainColor: {r: 1, g: 0.13679248, b: 0.13679248, a: 0}
+    m_HsvOffset: {x: -0.75, y: 0.2, z: -9.2, w: 0}
+    m_EmissionColor: {r: 0.4433962, g: 0.11921501, b: 0.11921501, a: 0}
+    m_EmissionStrength: 0
+  - m_MainColor: {r: 0.110137045, g: 0.8091404, b: 0.9339623, a: 0}
+    m_HsvOffset: {x: 0.31, y: 0.52, z: -2.69, w: 0}
+    m_EmissionColor: {r: 0.026922394, g: 0.35502464, b: 0.5188679, a: 0}
+    m_EmissionStrength: 0.21
+  - m_MainColor: {r: 0.110137045, g: 0.4161292, b: 0.9339623, a: 0}
+    m_HsvOffset: {x: 0.15, y: 0.44, z: -4.79, w: -0.11}
+    m_EmissionColor: {r: 0.09202562, g: 0.1340172, b: 0.41509432, a: 0}
+    m_EmissionStrength: 0.21
+  - m_MainColor: {r: 0.5782404, g: 0.013883919, b: 0.9811321, a: 0}
+    m_HsvOffset: {x: -0.45, y: 0.09, z: -12.02, w: 0}
+    m_EmissionColor: {r: 0.41568628, g: 0.16862746, b: 0.6784314, a: 0}
+    m_EmissionStrength: 0.25
+  - m_MainColor: {r: 0.87322, g: 0.8773585, b: 0.87672925, a: 0}
+    m_HsvOffset: {x: -0.28, y: 0.93, z: -3.19, w: 0}
+    m_EmissionColor: {r: 0.12840311, g: 0.11213955, b: 0.3773585, a: 0}
+    m_EmissionStrength: 0
+  - m_MainColor: {r: 0.49184686, g: 0.4723211, b: 0.5471698, a: 0}
+    m_HsvOffset: {x: -1.14, y: 0.74, z: -2.57, w: 0}
+    m_EmissionColor: {r: 0.05113843, g: 0.045701314, b: 0.122641504, a: 0}
+    m_EmissionStrength: 0.21
+  - m_MainColor: {r: 0.19971521, g: 0.20225468, b: 0.2264151, a: 0}
+    m_HsvOffset: {x: -11.71, y: 0.26, z: -0.84, w: 0}
+    m_EmissionColor: {r: 0, g: 0, b: 0, a: 0}
+    m_EmissionStrength: 0

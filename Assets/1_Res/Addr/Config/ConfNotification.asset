@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83c14e6c0f0498b7fa5ebb7032b708a8, type: 3}
+  m_Name: ConfNotification
+  m_EditorClassIdentifier:
+  daily_notifs:
+  - id: 101
+    title: Bus Go
+    msg: Can you solve the chaotic parking problem?
+    head_emoji: '💰📆💰 '
+    tail_emoji: ' 🌈🌈🌈'
+    small_icon: icon_small
+    large_icon: icon_1
+    localizationId: 47
+  rank_notifs:
+  - id: 201
+    title: Bus Go
+    msg: Match the corresponding vehicle and help the little person get on board!
+    head_emoji: '😀🎉 '
+    tail_emoji:
+    small_icon: icon_small
+    large_icon: icon_2
+    localizationId: 48
+  - id: 202
+    title: Bus Go
+    msg: Relieve traffic congestion, we need your help!
+    head_emoji: '😊🔥 '
+    tail_emoji:
+    small_icon: icon_small
+    large_icon: icon_3
+    localizationId: 49
+  - id: 203
+    title: Bus Go
+    msg: Only those with an IQ above 180 can achieve it!
+    head_emoji: '😀🎉 '
+    tail_emoji:
+    small_icon: icon_small
+    large_icon: icon_4
+    localizationId: 50
+  - id: 204
+    title: Bus Go
+    msg: How to restore traffic order?
+    head_emoji: '😘💖 '
+    tail_emoji:
+    small_icon: icon_small
+    large_icon: icon_5
+    localizationId: 51

@@ -1,0 +1,4 @@
+public interface GCOMPIDGBCB
+{
+	CMOPDNOLMKC GJKNIHFCKMM();
+}

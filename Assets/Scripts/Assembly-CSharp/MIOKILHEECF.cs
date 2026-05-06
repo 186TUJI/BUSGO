@@ -1,0 +1,1 @@
+internal delegate void MIOKILHEECF(object DEGBBOJAHNE, MPCKGNPLDFA JHGFFPILAFP);

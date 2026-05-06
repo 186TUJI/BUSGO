@@ -1,0 +1,290 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 480dafa520bff711a4e84214db141609, type: 3}
+  m_Name: ConfIap
+  m_EditorClassIdentifier:
+  consumableIdList:
+  - productId: busgo_4_starter_pack_199
+    coin: 400
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$1.99
+    type: 3
+  - productId: busgo_4_pack_499
+    coin: 600
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$4.99
+    type: 4
+  - productId: busgo_4_pack_999
+    coin: 1250
+    helicopter: 4
+    sortCar: 4
+    sortPassenger: 4
+    price: US$9.99
+    type: 5
+  - productId: busgo_4_pack_1999
+    coin: 2600
+    helicopter: 8
+    sortCar: 8
+    sortPassenger: 8
+    price: US$19.99
+    type: 6
+  - productId: busgo_4_pack_3999
+    coin: 6250
+    helicopter: 16
+    sortCar: 16
+    sortPassenger: 16
+    price: US$39.99
+    type: 7
+  - productId: busgo_4_pack_9999
+    coin: 18000
+    helicopter: 30
+    sortCar: 30
+    sortPassenger: 30
+    price: US$99.99
+    type: 8
+  - productId: busgo_4_vippass_3day
+    coin: 400
+    helicopter: 1
+    sortCar: 1
+    sortPassenger: 1
+    price: US$7.99
+    type: 9
+  - productId: busgo_4_vippass_7day
+    coin: 1100
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$14.99
+    type: 10
+  - productId: busgo_4_vippass_15day
+    coin: 2600
+    helicopter: 5
+    sortCar: 5
+    sortPassenger: 5
+    price: US$24.99
+    type: 11
+  - productId: busgo_4_350_coin
+    coin: 350
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$1.99
+    type: 12
+  - productId: busgo_4_1500_coin
+    coin: 1500
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$7.99
+    type: 13
+  - productId: busgo_4_3500_coin
+    coin: 3500
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$14.99
+    type: 14
+  - productId: busgo_4_7600_coin
+    coin: 7600
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$29.99
+    type: 15
+  - productId: busgo_4_13000_coin
+    coin: 13000
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$49.99
+    type: 16
+  - productId: busgo_4_27000_coin
+    coin: 27000
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$99.99
+    type: 17
+  - productId: busgo_4_revive_pack_899
+    coin: 1200
+    helicopter: 0
+    sortCar: 8
+    sortPassenger: 8
+    price: US$8.99
+    type: 19
+  - productId: busgo_4_booster_pack_399
+    coin: 0
+    helicopter: 3
+    sortCar: 3
+    sortPassenger: 3
+    price: US$3.99
+    type: 20
+  - productId: busgo_4_booster_pack_99
+    coin: 200
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$0.99
+    type: 21
+  - productId: busgo_4_tfo_pack_199
+    coin: 500
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$1.99
+    type: 22
+  - productId: busgo_4_tfo_pack_299
+    coin: 550
+    helicopter: 1
+    sortCar: 1
+    sortPassenger: 1
+    price: US$2.99
+    type: 23
+  - productId: busgo_4_tfo_pack_399
+    coin: 700
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$3.99
+    type: 24
+  - productId: busgo_4_tfo_pack_499
+    coin: 1750
+    helicopter: 3
+    sortCar: 3
+    sortPassenger: 3
+    price: US$4.99
+    type: 25
+  - productId: busgo_4_tfo_pack_origin
+    coin: 1750
+    helicopter: 3
+    sortCar: 3
+    sortPassenger: 3
+    price: US$8.99
+    type: 26
+  - productId: busgo_4_ngu_pack_399
+    coin: 900
+    helicopter: 3
+    sortCar: 3
+    sortPassenger: 3
+    price: US$3.99
+    type: 18
+  - productId: busgo_4_super_pack_999
+    coin: 400
+    helicopter: 8
+    sortCar: 8
+    sortPassenger: 8
+    price: US$9.99
+    type: 27
+  - productId: busgo_4_bonus_pack_699
+    coin: 1500
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$6.99
+    type: 28
+  - productId: busgo_4_theme_pack_299
+    coin: 700
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$2.99
+    type: 29
+  - productId: busgo_4_halloween_pack_299
+    coin: 700
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$2.99
+    type: 30
+  - productId: busgo_4_thanksgiving_pack_199
+    coin: 500
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$1.99
+    type: 31
+  - productId: busgo_4_thanksgiving_pack_299
+    coin: 550
+    helicopter: 1
+    sortCar: 1
+    sortPassenger: 1
+    price: US$2.99
+    type: 32
+  - productId: busgo_4_thanksgiving_pack_399
+    coin: 700
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$3.99
+    type: 33
+  - productId: busgo_4_thanksgiving_pack_499
+    coin: 1750
+    helicopter: 3
+    sortCar: 3
+    sortPassenger: 3
+    price: US$4.99
+    type: 34
+  - productId: busgo_4_christmas_pack_199
+    coin: 500
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$1.99
+    type: 35
+  - productId: busgo_4_christmas_pack_299
+    coin: 550
+    helicopter: 1
+    sortCar: 1
+    sortPassenger: 1
+    price: US$2.99
+    type: 36
+  - productId: busgo_4_christmas_pack_399
+    coin: 700
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$3.99
+    type: 37
+  - productId: busgo_4_christmas_pack_499
+    coin: 1750
+    helicopter: 3
+    sortCar: 3
+    sortPassenger: 3
+    price: US$4.99
+    type: 38
+  nonConsumableIdList:
+  - productId: busgo_removead_699
+    coin: 0
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$6.99
+    type: 1
+  - productId: busgo_2_removead_699
+    coin: 0
+    helicopter: 0
+    sortCar: 0
+    sortPassenger: 0
+    price: US$6.99
+    type: 0
+  - productId: busgo_2_ads_pack_999
+    coin: 400
+    helicopter: 2
+    sortCar: 2
+    sortPassenger: 2
+    price: US$9.99
+    type: 2
+  subscriptionIdList: []

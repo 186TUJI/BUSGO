@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15429d8bd14cb8764d67f883e2124065, type: 3}
+  m_Name: SceneAnimData
+  m_EditorClassIdentifier:
+  m_RoleStartInterval: 0.1
+  m_RoleMoveWhenBornSpeed: 10
+  m_RoleMoveOnQueueSpeed: 8
+  m_RoleMoveToCarSpeed: 8
+  m_RoleRotateSpeed: 10
+  m_ScalingOfRoleInQueue: {x: 1.48, y: 1.48, z: 1.48}
+  m_ScalingOfRoleInSeat: {x: 1.6, y: 1.6, z: 1.6}
+  m_RoleBoardingVipInterval: 0.05
+  m_RoleRefreshTimes: 6
+  m_RoleRefreshInterval: 0.1
+  m_RoleRefreshAnimTime: 1.5
+  m_VehicleToParkingSpeed: 31.5
+  m_VehicleLeaveParkingSpeed: 31
+  m_VehicleLeaveParkingSpeedCorrection: 0.2
+  m_ParkingVipHieTime: 0.45
+  m_ParkingVipHideCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  m_VehicleRotateSpeed: 26
+  m_VehicleHintSpeedV0: 30
+  m_VehicleHintSpeedA: 500
+  m_VehicleToHintCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0.036915507
+      outSlope: 0.036915507
+      weightedMode: 2
+      inWeight: 0.33333334
+      outWeight: 0.19166666
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  m_VehicleToHintDelay: 0.1
+  m_VehicleTimeHintBack: 2.5
+  m_VehicleBackCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0.036518652
+      outSlope: 0.036518652
+      weightedMode: 0
+      inWeight: 0.12916666
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  m_VehicleRefreshTimes: 6
+  m_VehicleRefreshInterval: 0.1
+  m_BlindVehicleRefreshTimes: 6
+  m_BlindVehicleRefreshInterval: 0.1
+  m_BlindVehicleRefreshAnimStart: 3
+  m_BlindVehicleRefreshEndTime: 0.7
+  m_VehicleRefreshAnimTime: 1.5
+  m_VehicleParkingScale: 0.9
+  m_GarageBornScale: {x: 0.6, y: 0.6, z: 0.6}
+  m_VehicleLengthArr:
+  - 3.3
+  - 3.7488
+  - 5.104
+  m_HelicopterMoveSpeed: 20
+  m_HelicopterRotateSpeed: 19
+  m_HelicopterMoveHeight: 5
+  m_HelicopterRotateTime: 0.4
+  m_EmojiRefreshIntervalMin: 3000
+  m_EmojiRefreshIntervalMax: 10000
+  m_CollideEffDestroyDelay: 1
+  m_ExhaustEffDestroyDelay: 1
+  m_TrafficLightDelay: 2.4

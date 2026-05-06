@@ -1,0 +1,14 @@
+internal class JPEPCJLDHJP
+{
+	private const int HHJFJPBBACO = 5;
+
+	private const int DKDENDHDLGJ = 65536;
+
+	private void OGAHHANCBFK(ushort GGONEOADPLB, KFBJFJPOJNO HEGDJODBECC)
+	{
+	}
+
+	public void LAOHPPPCGAB(JMGFFDLEKBP GFFJHHKOMJH, KFBJFJPOJNO HEGDJODBECC, bool MCKGILIGBFF)
+	{
+	}
+}
